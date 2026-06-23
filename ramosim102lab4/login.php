@@ -35,7 +35,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <style>
         body {
             font-family: Arial, sans-serif;
-            background: #f0f2f5;
+            background:green;
             height: 100vh;
             margin: 0;
             display: flex;
@@ -74,7 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .auth-box button {
             width: 100%;
             padding: 10px;
-            background: rgb(62, 16, 68);
+            background: #8b5426;
             color: white;
             border: none;
             border-radius: 5px;
